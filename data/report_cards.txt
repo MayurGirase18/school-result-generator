@@ -1,0 +1,20 @@
+
+==== Report card ====
+
+Student name: Mayur
+Marks: [96, 95, 93, 92, 91]
+Total obtained marks: 467
+Percentage: 93.4%
+Grade: A
+Status: Pass
+
+
+==== Report card ====
+
+Student name: Ram
+Marks: [98, 97, 95, 96, 92]
+Total obtained marks: 478
+Percentage: 95.6%
+Grade: A
+Status: Pass
+
