@@ -18,3 +18,13 @@ Percentage: 95.6%
 Grade: A
 Status: Pass
 
+
+==== Report card ====
+
+Student name: Mayur Girase
+Marks: [95, 92, 91, 85, 80]
+Total obtained marks: 443
+Percentage: 88.6%
+Grade: B
+Status: Pass
+
